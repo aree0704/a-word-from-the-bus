@@ -310,3 +310,7 @@ The puddle had 4.50, 5.33 and 4.50, second in round 3 with "exact change" at the
 The 14 on the forehead had 7.17, 4.83 (first in round 2) and 6.00, and its longer versions came last or near it.
 My own first, the toast, had 12.33 and came fourteenth of 17, with its logic called muddled by three readers; the vote was first for three readers and near the last for two, who could not tell which way it went.
 So the entry is now the rude doors, and the section "Why the first" above stands only as a record of what I thought before.
+
+Later: the rude doors were entered first, as version 2.
+This version is the puddle, "I saw you waving, but I hit the puddle, so I kept going, because you can't soak a person to the waist and then ask for exact change", to be entered after the first judged round so that the real judge sees both.
+Five of the six readers of round 3 put the doors before the puddle.

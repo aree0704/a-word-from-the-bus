@@ -5,14 +5,14 @@ from pathlib import Path
 
 LIMIT = 280
 
-# "Sailed right past" is there because the first wording only said that the bus
-# held the noise in, and left the reader to work out that it never stopped.
-# The excuse needs the offence in it, and "sailed" keeps the bus dignified
-# for the few words before we learn what it was holding in.
+# "So I kept going" stays because a puddle alone does not say that the bus
+# never stopped, and that is the thing it has to excuse.
+# "Exact change" comes last because it is what a bus really asks for, and the
+# pettiest thing one could say to somebody it has just soaked.
 LINE = (
-    "My doors have made a very rude noise since Tuesday, "
-    "and you were waving next to two nuns, "
-    "so I sailed right past and held it in until Church Street."
+    "I saw you waving, but I hit the puddle, so I kept going, "
+    "because you can't soak a person to the waist "
+    "and then ask for exact change."
 )
 
 
