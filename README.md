@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/aree0704/a-word-from-the-bus/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/leaderboard)
 [![reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/aree0704/a-word-from-the-bus/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 
-> For six years you've come running round the corner with toast in your mouth just as I pull away, so when I saw you standing at the stop today, waving, I figured I'd already left, and sped right past you to catch up with myself.
+> My doors have made a very rude noise since Tuesday, and you were waving next to two nuns, so I sailed right past and held it in until Church Street.
 
 The bus drove past somebody who stood at the stop and waved. This is its excuse, in one sentence.
 
@@ -12,7 +12,12 @@ The bus drove past somebody who stood at the stop and waved. This is its excuse,
 
 72 lines from 23 angles, cut to 16. Each of the 16 was rewritten three ways, the best eight
 were compared in pairs in both orders, and the best two were changed a word at a time.
-All of it, with the ten lines that were left at the end, is in [NOTES.md](NOTES.md).
+That left a shortlist of ten, with a different line in front.
+
+Then blind readers, AI models from three companies, ranked the lines in three rounds of six.
+They put the author's own favourite near the bottom and this one, fifth on the shortlist,
+first in the last round, after it had been shortened and made to say that the bus went by.
+The lines, the cuts and the readers' result are in [NOTES.md](NOTES.md).
 
 ## How to run it
 

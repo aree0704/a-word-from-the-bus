@@ -301,3 +301,12 @@ It needs no knowledge beyond having once been late for a bus. The rider is caugh
 shameful, the bus draws a wrong but tidy conclusion from it, and then acts on that conclusion with full confidence.
 What could lose a game: it is 40-odd words long, the first laugh is the toast and the big one comes late; a judge who
 wants the shortest line will prefer number 2, or the wiper.
+
+## Readers
+
+Three rounds of six blind readers each (models from three companies, asked by the planning assistant) ranked these lines and tightened versions of them, 17, 14 and 13 lines a round.
+The rude doors had mean places of 5.33, 6.17 and 3.67, first in round 3; my wording never said that the bus went by, and "I sailed right past" repairs that.
+The puddle had 4.50, 5.33 and 4.50, second in round 3 with "exact change" at the end; three readers called "I was stopping, I really was" slow.
+The 14 on the forehead had 7.17, 4.83 (first in round 2) and 6.00, and its longer versions came last or near it.
+My own first, the toast, had 12.33 and came fourteenth of 17, with its logic called muddled by three readers; the vote was first for three readers and near the last for two, who could not tell which way it went.
+So the entry is now the rude doors, and the section "Why the first" above stands only as a record of what I thought before.

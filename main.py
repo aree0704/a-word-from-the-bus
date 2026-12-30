@@ -5,12 +5,14 @@ from pathlib import Path
 
 LIMIT = 280
 
+# "Sailed right past" is there because the first wording only said that the bus
+# held the noise in, and left the reader to work out that it never stopped.
+# The excuse needs the offence in it, and "sailed" keeps the bus dignified
+# for the few words before we learn what it was holding in.
 LINE = (
-    "For six years you've come running round the corner "
-    "with toast in your mouth just as I pull away, "
-    "so when I saw you standing at the stop today, waving, "
-    "I figured I'd already left, "
-    "and sped right past you to catch up with myself."
+    "My doors have made a very rude noise since Tuesday, "
+    "and you were waving next to two nuns, "
+    "so I sailed right past and held it in until Church Street."
 )
 
 
