@@ -276,7 +276,7 @@ the scene, and two turns to C's one. If a reader finds A long, C is the one to t
 ## Shortlist
 
 1. For six years you've come running round the corner with toast in your mouth just as I pull away, so when I saw you standing at the stop today, waving, I figured I'd already left, and sped right past you to catch up with myself.
-2. I saw you waving and I was stopping, I really was, but I hit the puddle first, and you can't soak a person to the waist and then charge them $2.75.
+2. I saw you waving and I was stopping, I really was, until I hit the puddle, and you can't soak a person to the waist and then charge them $2.75.
 3. You called in sick at 8:05, so when you waved me down at 8:40 with a beach towel round your neck, I kept going, because your boss was in my front seat passing round your get-well card.
 4. On Thursday you told the whole stop you could walk to work faster than me, so when you waved this morning I took it for the start, and I've been outside your office since 8:20.
 5. My front doors have made a very rude noise since Tuesday, and when I saw you waving there were two nuns next to you, so I held it in until Church Street.
@@ -287,6 +287,13 @@ the scene, and two turns to C's one. If a reader finds A long, C is the one to t
 10. I was on time this morning for the first time in eleven years, so I drove right past you waving, because I'd never seen your stop in daylight.
 
 Numbers 8 (the passengers' vote) and 10 (the timetable) are the crowded subjects; 8 is the one pushed a step further.
+
+Last change to number 2: "but I hit the puddle first" to "until I hit the puddle", because "until" says that it did
+not stop. It is still only implied that the bus went by, which matters for the judge's first criterion.
+
+The final wording of number 1 read again against its nearest rivals, both orders: number 2, by 1 and 1 (says plainly
+that it sped past; two turns); number 3, by 1 and 1 (nobody has to happen to be on board); number 4, by 1 and 1
+(quicker to picture); the wiper, by 2 and 1 (a person in it). None of these is a wide margin.
 
 ## Why the first
 
