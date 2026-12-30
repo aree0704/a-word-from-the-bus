@@ -314,3 +314,9 @@ So the entry is now the rude doors, and the section "Why the first" above stands
 Later: the rude doors were entered first, as version 2.
 This version is the puddle, "I saw you waving, but I hit the puddle, so I kept going, because you can't soak a person to the waist and then ask for exact change", to be entered after the first judged round so that the real judge sees both.
 Five of the six readers of round 3 put the doors before the puddle.
+
+Last version: the doors came 862nd of 2,990 in the first judged round, although readers had put them first.
+The planning assistant then had the judge's own model (GLM-5.3-Flash, on its own account, with the published brief) compare all lines written for this entry and 24 new ones in pairs, both orders, and the doors were 24th and the puddle 38th of the first 39.
+In the last comparison of ten lines, 72 calls each, five were level at the top, and the entry is one of them: "I saw you waving and put it to a vote, and it was fifteen all until your mother put down her shopping, raised her hand, and asked me to speed up."
+It is number 8 of the shortlist, tightened.
+Readers had found the shorter vote line unclear about which way the vote went, and "asked me to speed up" answers that.

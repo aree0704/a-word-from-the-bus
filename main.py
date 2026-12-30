@@ -5,14 +5,14 @@ from pathlib import Path
 
 LIMIT = 280
 
-# "So I kept going" stays because a puddle alone does not say that the bus
-# never stopped, and that is the thing it has to excuse.
-# "Exact change" comes last because it is what a bus really asks for, and the
-# pettiest thing one could say to somebody it has just soaked.
+# The mother puts her shopping down first because it makes the reader wait, and
+# because a person who frees a hand to vote has thought about it.
+# The raised hand alone could still be a vote for stopping. What she asks for
+# settles it, says that the bus went by, and is worse than a plain no.
 LINE = (
-    "I saw you waving, but I hit the puddle, so I kept going, "
-    "because you can't soak a person to the waist "
-    "and then ask for exact change."
+    "I saw you waving and put it to a vote, "
+    "and it was fifteen all until your mother put down her shopping, "
+    "raised her hand, and asked me to speed up."
 )
 
 
